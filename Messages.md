@@ -22,3 +22,20 @@
 | 14372  | UseGadgetInRoomMessage  |
 | 14600  | ChangeNameMessage  |
 | 14777  | DoNotDistrubMessage  |
+
+### Server Messages
+| ID  | NAME |
+| ------------- | ------------- |
+| 20103  | LoginFailedMessage  |
+| 20104  | LoginOkMessage  |
+| 20108  | KeepAliveOkMessage  |
+| 23302  | GenrateClanInviteLinkMessage  |
+| 24101  | OwnHomeDataMessage  |
+| 24111  | OpenBoxMessage  |
+| 24113  | ProfileMessage  |
+| 24124  | GameroomDataMessage  |
+| 24125  | QuitRoomResponseMessage  |
+| 24301  | ClubProfileMessage  |
+| 24312  | SendClubChatMessage  |
+| 24399  | ClubInfoMessage  |
+| 23456  | BattleResultMessage  |
