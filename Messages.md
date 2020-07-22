@@ -32,7 +32,7 @@
 | 20104  | LoginOkMessage  |
 | 20108  | KeepAliveOkMessage  |
 | 24101  | OwnHomeDataMessage  |
-| 24111  | OpenBoxMessage  |
+| 24111  | LogicCommandMessage  |
 | 24113  | ProfileMessage  |
 | 24124  | GameroomDataMessage  |
 | 24125  | QuitRoomResponseMessage  |
