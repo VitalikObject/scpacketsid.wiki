@@ -1,6 +1,7 @@
 # Brawl Stars
 
 ### Client Messages
+#### 26.165 - 28.189
 | ID  | NAME |
 | ------------- | ------------- |
 | 10100  | ClientHelloMessage  |
@@ -24,6 +25,7 @@
 | 14777  | DoNotDistrubMessage  |
 
 ### Server Messages
+#### 26.165 - 28.189
 | ID  | NAME |
 | ------------- | ------------- |
 | 20103  | LoginFailedMessage  |
