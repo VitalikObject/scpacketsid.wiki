@@ -20,6 +20,7 @@
 | 14353  | QuitRoomMessage  |
 | 14354  | ChangeBrawlerInRoomMessage  |
 | 14363  | ChangeMapMessage  |
+| 14366  | ClientActionMessage  |
 | 14372  | UseGadgetInRoomMessage  |
 | 14600  | ChangeNameMessage  |
 | 14777  | DoNotDistrubMessage  |
