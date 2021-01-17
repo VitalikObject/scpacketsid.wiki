@@ -8,21 +8,21 @@
 | 10101  | LoginMessage  |
 | 10108  | KeepAliveMessage  |
 | 10110  | AnalyticsEventMessage  |
-| 10212  | SetNameMessage  |
-| 10309  | ClanInviteLinkMessage  |
+| 10212  | ChangeAvatarNameMessage|
+| 10309  | GetAllianceInviteTokenMessage  |
 | 14102  | EndClientTurnMessage  |
-| 14109  | ExitButtonMessage  |
-| 14110  | BattleEndMessage  |
-| 14113  | AskProfileMessage  |
-| 14302  | OpenClubMessage  |
-| 14315  | ChatToClubMessage  |
-| 14350  | CreateGameroomMessage  |
-| 14353  | QuitRoomMessage  |
-| 14354  | ChangeBrawlerInRoomMessage  |
-| 14363  | ChangeMapMessage  |
-| 14366  | ClientActionMessage  |
+| 14109  | GoHomeFromOfflinePractiseMessage |
+| 14110  | AskForBattleEndMessage |
+| 14113  | GetPlayerProfileMessage|
+| 14302  | AskForAllianceDataMessage |
+| 14315  | ChatToAllianceStreamMessage|
+| 14350  | TeamCreateMessage|
+| 14353  | TeamLeaveMessage  |
+| 14354  | TeamChangeMemberSettingsMessage|
+| 14363  | TeamSetLocationMessage|
+| 14366  | PlayerStatusMessage|
 | 14372  | UseGadgetInRoomMessage  |
-| 14600  | ChangeNameMessage  |
+| 14600  | AvatarNameCheckRequestMessage|
 | 14777  | DoNotDistrubMessage  |
 
 ### Server Messages
@@ -34,11 +34,11 @@
 | 20108  | KeepAliveOkMessage  |
 | 24101  | OwnHomeDataMessage  |
 | 24111  | ProcessLogicCommandMessage  |
-| 24113  | ProfileMessage  |
-| 24124  | GameroomDataMessage  |
-| 24125  | QuitRoomResponseMessage  |
-| 24301  | ClubProfileMessage  |
-| 23302  | GenrateClanInviteLinkMessage  |
-| 24312  | SendClubChatMessage  |
-| 24399  | ClubInfoMessage  |
-| 23456  | BattleResultMessage  |
+| 24113  | PlayerProfileMessage |
+| 24124  | TeamMessage|
+| 24125  | TeamLeftMessage |
+| 24301  | AllianceDataMessage|
+| 23302  | GetAllianceInviteTokenResultMessage|
+| 24312  | AllianceStreamEntryMessage|
+| 24399  | MyAllianceMessage|
+| 23456  | BattleEndMessage  |
